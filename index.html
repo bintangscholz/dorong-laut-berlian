@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" href="data:," />
 <title>Dorong Laut Berlian</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -203,32 +203,6 @@
   .btn-sub{background:linear-gradient(135deg,#19c2e6,#0b8fc4);color:#fff;box-shadow:0 10px 22px rgba(11,143,196,.4)}
   .btn-ghost{background:transparent;color:var(--panel-ink);border:2px solid rgba(120,180,220,.65);
     padding:12px 18px;font-size:15px}
-  /* ---------- iklan / sponsor (di bawah area main) ---------- */
-  .ad-section{
-    background:linear-gradient(180deg,var(--deep),#032544);
-    padding:26px 16px calc(30px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
-    display:flex;justify-content:center;
-  }
-  .ad-box{
-    width:min(360px,100%);background:var(--panel);color:var(--panel-ink);
-    border-radius:22px;box-shadow:var(--shadow);padding:16px 14px 18px;text-align:center;
-  }
-  .ad-label{
-    margin:0 0 12px;font-family:"Fredoka",sans-serif;font-weight:600;
-    font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;
-  }
-  .ad-banner{
-    width:300px;max-width:100%;min-height:250px;margin:0 auto;
-    display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:12px;
-  }
-  .ad-banner iframe{max-width:100%;border:0}
-  .ad-links{display:flex;flex-direction:column;gap:10px;margin-top:14px}
-  .ad-link{
-    display:block;padding:13px 18px;border-radius:999px;text-decoration:none;
-    font-family:"Fredoka",sans-serif;font-weight:700;font-size:16px;color:#fff;
-    background:linear-gradient(135deg,#19c2e6,#0b8fc4);box-shadow:0 8px 18px rgba(11,143,196,.35);
-  }
-  .ad-link:active{transform:scale(.97)}
   .hidden{display:none!important}
   @media (max-width:560px){
     .boat{left:-4%;width:270px}
@@ -375,27 +349,6 @@
   </div>
 </main>
 
-<section class="ad-section" aria-label="Iklan sponsor">
-  <div class="ad-box">
-    <p class="ad-label">Iklan • Sponsor</p>
-    <div class="ad-banner">
-      <script>
-        atOptions = {
-          'key' : 'dec92f7efc46c340c7cae80e13ad1e9a',
-          'format' : 'iframe',
-          'height' : 250,
-          'width' : 300,
-          'params' : {}
-        };
-      </script>
-      <script data-cfasync="false" src="https://carwheelcn.com/22/dec92f7efc46c340c7cae80e13ad1e9a"></script>
-    </div>
-    <div class="ad-links">
-      <a class="ad-link" href="https://asiafilm.org/4/7ff606158ca105b26cf0b7dfb277ec90" target="_blank" rel="sponsored noopener noreferrer">Penawaran Sponsor 1</a>
-      <a class="ad-link" href="https://apiguinee.org/4/dd7c9aa3f6661c56cf5c75a2836a9617" target="_blank" rel="sponsored noopener noreferrer">Penawaran Sponsor 2</a>
-    </div>
-  </div>
-</section>
 
 <script>
 (function(){
